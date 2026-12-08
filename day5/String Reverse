@@ -1,0 +1,5 @@
+a=input()
+rev=""
+for ch in a:
+  rev=ch+rev
+print(rev)

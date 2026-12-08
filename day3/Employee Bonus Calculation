@@ -1,0 +1,13 @@
+emp_s=int(input())
+exp=int(input())
+if exp>10:
+  bonus=emp_s*(20/100)
+elif exp>=6 and exp<=10:
+  bonus=emp_s*(15/100)
+elif exp>=3 and exp<=5:
+  bonus=emp_s*(10/100)
+elif exp<3:
+  bonus=emp_s*(5/100)
+f_salare=emp_s+bonus
+print(f"Bonus: Rs. {bonus:.1f}")
+print(f"Final Salary: Rs. {f_salare:.1f}")

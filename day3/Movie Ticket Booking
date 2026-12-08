@@ -1,0 +1,13 @@
+c_age=int(input())
+t_price=int(input())
+if c_age<12:
+  dis=t_price*(50/100)
+elif c_age>=12 and c_age<=25:
+  dis=t_price*(20/100)
+elif c_age>=26 and c_age<=59:
+  dis=0
+elif c_age>=60:
+  dis=t_price*(30/100)
+f_price=t_price-dis
+print(f"Discount: Rs. {dis:.1f}")
+print(f"Final Ticket Price: Rs. {f_price:.1f}")

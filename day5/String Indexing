@@ -1,0 +1,7 @@
+n=input()
+a=n.strip()
+l=len(n)
+mid=l//2
+print(a[0],end = " ")
+print(a[mid],end = " ")
+print(a[-1])

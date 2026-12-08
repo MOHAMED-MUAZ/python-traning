@@ -1,0 +1,9 @@
+clr=input()
+if clr=="Red":
+  print("Stop")
+elif clr=="Yellow":
+  print("Get Ready")
+elif clr=="Green":
+  print("Go")
+else:
+  print("Invalid signal")

@@ -1,0 +1,15 @@
+num=abs(int(input()))
+maxv=secmax=-1
+if num==0:
+  print("-1")
+else:
+  while num>0:
+    d=num%10
+    if d>maxv:
+      secmax=maxv
+      maxv=d
+    elif d<maxv and d>secmax:
+      secmax=d
+    num=num//10
+  print(secmax)
+    

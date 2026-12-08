@@ -1,0 +1,8 @@
+string=input().lower()
+rev=""
+for ch in string:
+    rev=ch+rev
+if rev==string:
+    print("Palindrom")
+else:
+    print("Not a palindrom")

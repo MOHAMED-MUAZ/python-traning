@@ -1,0 +1,16 @@
+balance=float(input())
+w_a=float(input())
+if w_a>0:
+  if w_a%100==0:
+    if w_a < balance:
+      if (balance-w_a) >= 1000:
+        print(f"Remaining Balance: {balance-w_a:.0f}")
+      else:
+        print("Minimum balance of Rs. 1000 must be maintained")
+    else:
+      print("Insufficient balance")
+  else:
+    print("Withdrawal amount must be a multiple of 100")
+else:
+  print("Invalid withdrawal amount")
+    

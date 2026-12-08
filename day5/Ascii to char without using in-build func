@@ -1,0 +1,10 @@
+string=input()
+res=""
+for ch in string:
+  aci=ord(ch)
+  if aci >= 97 and aci <=122:
+    aci=aci-32
+    res=res+chr(aci)
+  else:
+    res=res+ch
+print(res)

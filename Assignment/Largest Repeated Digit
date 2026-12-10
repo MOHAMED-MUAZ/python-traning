@@ -1,0 +1,15 @@
+n = int(input())
+largest = -1
+while n > 0:
+    digit = n % 10
+    count = 0
+    temp = n
+    while temp > 0:
+        rem = temp % 10
+        if rem == digit:
+            count += 1
+        temp = temp // 10
+    if count >= 2 and digit > largest:
+        largest = digit
+    n = n // 10
+print(largest)

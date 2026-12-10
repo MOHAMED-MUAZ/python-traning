@@ -1,0 +1,10 @@
+size=int(input())
+li=list(map(int,input().split())) if size>0 else []
+val=int(input())
+re=[]
+for i in li:
+  if val!=i:
+    re.append(i)
+    
+print(*re)
+  

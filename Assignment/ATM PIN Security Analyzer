@@ -1,0 +1,21 @@
+n = int(input())
+a = n // 1000
+b = (n // 100) % 10
+c = (n // 10) % 10
+d = n % 10
+if n >= 1000 and n <= 9999:
+    if a != b or b != c or c != d:
+        if a + b != c + d:
+            if a % 2 == 0 or b % 2 == 0 or c % 2 == 0 or d % 2 == 0:
+                if a % 2 != 0 or b % 2 != 0 or c % 2 != 0 or d % 2 != 0:
+                    print("Secure PIN")
+                else:
+                    print("Weak PIN")
+            else:
+                print("Weak PIN")
+        else:
+            print("Weak PIN")
+    else:
+        print("Weak PIN")
+else:
+    print("Weak PIN")

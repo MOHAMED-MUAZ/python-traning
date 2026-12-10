@@ -1,0 +1,9 @@
+li=list(map(int,input().split()))
+sum=0
+pro=1
+for i in li:
+  sum+=i
+print(sum)
+for i in li:
+  pro=pro*i
+print(pro)

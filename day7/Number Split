@@ -1,0 +1,6 @@
+size=int(input())
+li=list(map(int,input().split()))
+pos=[x for x in li if x>0]
+neg=[x for x in li if x<0]
+print(*pos)
+print(*neg)

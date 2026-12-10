@@ -1,0 +1,17 @@
+paragraph = input().lower()
+target = input().strip().lower()
+count = 0
+current_word = []
+for ch in paragraph:
+    if ch.isalnum():
+        current_word.append(ch)
+    else:
+        if "".join(current_word) == target:
+            count += 1
+        current_word = []
+
+if "".join(current_word) == target:
+    count += 1
+
+print(f"Found: {'Yes' if count > 0 else 'No'}")
+print(f"Occurrences: {count}")

@@ -1,0 +1,4 @@
+sen=input()
+lis=sen.split()
+for word in lis:
+  print(word[::-1],end=" ")

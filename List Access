@@ -1,4 +1,0 @@
-size=int(input())
-li=list(map(int,input().split()))
-ind=int(input())
-print(li[ind])
